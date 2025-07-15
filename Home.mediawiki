@@ -1,0 +1,2 @@
+==Welcome to the Flywheel New Continent wiki!==
+'''Technical details, management standards, as well as useful guidance deploying there.'''
